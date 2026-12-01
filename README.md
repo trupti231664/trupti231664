@@ -7,7 +7,7 @@ I'm passionate about working with data, building interactive dashboards, develop
 ## 🚀 About Me
 
 - 🎓 MCA Student
-- 📊 Interested in Data Analytics, Data Science, and Python Development
+- 📊 Interested in Data Analytics, Data Science, SQL Developer and Python Development
 - 💻 Learning and building practical projects
 - 🌱 Continuously improving my technical and analytical skills
 
